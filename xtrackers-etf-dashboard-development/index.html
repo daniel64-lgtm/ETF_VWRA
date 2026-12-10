@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="description" content="Deutschsprachiges Dashboard für den Vanguard FTSE All-World UCITS ETF (Acc) in CHF an der SIX Swiss Exchange (Ticker VWRA / VWRA.SW, ISIN IE00BK5BQT80, Valor 48616202): Kurs in CHF, Marktlage, Vergleiche, Sparplan-Rechner, Szenarien und Fakten. Reine Information, keine Anlageberatung." />
+    <meta name="theme-color" content="#f6f5f1" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#080b14" media="(prefers-color-scheme: dark)" />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%233946d8'/%3E%3Cpath d='M6 22 L12 14 L16 18 L26 8' stroke='white' stroke-width='2.8' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E"
+    />
+    <title>Vanguard FTSE All-World Dashboard · VWRA in CHF (IE00BK5BQT80)</title>
+    <script>
+      (function () {
+        try {
+          var stored = localStorage.getItem('vwra-theme');
+          var dark = stored ? stored === 'dark' : window.matchMedia('(prefers-color-scheme: dark)').matches;
+          if (dark) document.documentElement.classList.add('dark');
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
